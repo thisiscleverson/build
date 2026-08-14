@@ -20,3 +20,7 @@ function post_assign_board_extlinux_paths() {
 	INITRD_PATH="/boot/uInitrd"
 	FDT_PATH="/boot/dtb/${BOOT_FDT_FILE}"
 }
+
+function write_uboot_platform() {
+	:	
+}
